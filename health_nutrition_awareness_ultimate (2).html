@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#176b4b">
+<title>Health & Nutrition Awareness</title>
+<style>
+:root{--green:#176b4b;--green2:#e8f5ee;--mint:#f5fbf7;--ink:#18352a;--muted:#60756a;--line:#dce9e0;--orange:#f2a65a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fbfdfb;color:var(--ink);line-height:1.6}
+header{background:linear-gradient(120deg,#0e5138,#24865d);color:white;padding:18px max(5%,calc((100% - 1150px)/2));position:sticky;top:0;z-index:5;box-shadow:0 3px 14px #1238}
+.brand{font-size:1.2rem;font-weight:800}.tag{font-size:.85rem;opacity:.9}nav{display:flex;gap:8px;overflow:auto;padding:10px 0 2px}nav a{color:white;text-decoration:none;white-space:nowrap;padding:7px 11px;border:1px solid #ffffff55;border-radius:22px;font-size:.85rem}
+main{max-width:1150px;margin:auto;padding:24px 18px}.hero{background:linear-gradient(130deg,#e6f5eb,#f8fbdf);border:1px solid var(--line);border-radius:24px;padding:35px 25px;margin:10px 0 25px}.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;margin:0 0 12px}.hero p{max-width:720px;color:#426253}.pill{display:inline-block;background:#d3eadb;color:#15563c;border-radius:20px;padding:5px 11px;font-size:.8rem;font-weight:700}
+h2{font-size:1.65rem;margin:34px 0 12px}h3{margin:5px 0 8px}.sub{color:var(--muted);margin-top:-5px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:0 4px 15px #153c0a08}.card p{color:var(--muted);margin:5px 0}.emoji{font-size:1.7rem}.callout{background:#fff7e9;border-left:4px solid var(--orange);padding:14px 16px;border-radius:10px;margin:16px 0;color:#634522}
+label{display:block;font-weight:700;margin:10px 0 5px}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;padding:11px;border:1px solid #cbdcd0;border-radius:10px;background:#fff;color:var(--ink)}button{border:0;background:var(--green);color:white;padding:10px 15px;border-radius:10px;font-weight:700;cursor:pointer;margin-top:10px}button.secondary{background:#e8f4ec;color:var(--green)}button:focus,a:focus,input:focus,select:focus{outline:3px solid #f3b96b;outline-offset:2px}.result{margin-top:12px;padding:13px;background:var(--green2);border-radius:10px;font-weight:700;min-height:45px}.small{font-size:.84rem;color:var(--muted)}.foodlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}.food{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}.food strong{display:block}.food span{color:var(--muted);font-size:.9rem}.bar{height:8px;background:#e8f0ea;border-radius:8px;overflow:hidden;margin-top:7px}.bar i{display:block;height:100%;background:#4b9b6e}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}.recipe ul{padding-left:20px;margin:6px 0}.quiz-q{padding:13px;border:1px solid var(--line);border-radius:12px;margin:10px 0;background:white}.quiz-q label{font-weight:400}.footer{background:#123f2d;color:#eaf5ee;margin-top:45px;padding:25px;text-align:center}.lang-kn{display:none}.lang-kn.show{display:inline}.lang-en.hide{display:none}table{width:100%;border-collapse:collapse}td,th{text-align:left;border-bottom:1px solid var(--line);padding:9px}th{background:#eff7f1}
+@media(max-width:600px){header{padding:13px 14px}.hero{padding:25px 18px}main{padding:16px 13px}nav{margin-right:-5px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">🌿 Health & Nutrition Awareness</div>
+ <div class="tag">Learn • Explore • Make informed healthy choices</div>
+ <nav>
+  <a href="#home">Home</a><a href="#food">Food explorer</a><a href="#calculator">Calculators</a><a href="#movement">Movement</a><a href="#yoga">Yoga</a><a href="#recipes">Recipes</a><a href="#learn">Learn & quiz</a>
+ </nav>
+</header>
+<main>
+<section class="hero" id="home">
+ <span class="pill">COMMUNITY HEALTH EDUCATION</span>
+ <h1>Small healthy choices,<br>stronger everyday habits.</h1>
+ <p>Explore everyday foods, understand nutrition labels, learn about movement and yoga, and try simple interactive activities. This website is for general education—not diagnosis or a personal diet prescription.</p>
+ <button onclick="document.querySelector('#food').scrollIntoView()">Explore food nutrition</button>
+ <button class="secondary" onclick="document.querySelector('#learn').scrollIntoView()">Try the quiz</button>
+</section>
+
+<h2>Explore the website</h2>
+<div class="grid">
+ <div class="card"><div class="emoji">🥗</div><h3>Food & nutrients</h3><p>Explore approximate energy and nutrients in familiar foods.</p></div>
+ <div class="card"><div class="emoji">🚶</div><h3>Movement</h3><p>Learn about walking, cycling, sports and everyday activity.</p></div>
+ <div class="card"><div class="emoji">🧘</div><h3>Yoga & calm</h3><p>Discover beginner-friendly yoga, breathing and relaxation.</p></div>
+ <div class="card"><div class="emoji">🍲</div><h3>Healthy recipes</h3><p>Try simple Indian meal ideas and learn about ingredients.</p></div>
+ <div class="card"><div class="emoji">🔎</div><h3>Food label literacy</h3><p>Understand serving size, ingredients and nutrition facts.</p></div>
+ <div class="card"><div class="emoji">🎯</div><h3>Quiz & activities</h3><p>Check what you have learned with a short quiz.</p></div>
+</div>
+
+<section id="food">
+<h2>🥗 Food nutrition explorer</h2>
+<p class="sub">Select a food to view an approximate value for a typical serving. Real values vary by recipe, size and preparation.</p>
+<div class="card">
+ <label for="foodSearch">Search foods</label><input id="foodSearch" placeholder="Type rice, idli, banana, ragi..." oninput="renderFoods()">
+ <div class="foodlist" id="foodList"></div>
+</div>
+<div class="callout"><b>Remember:</b> Calories are only one part of food. Protein, fibre, vitamins, minerals, variety, culture, appetite and overall wellbeing also matter. Food is not “good” or “bad” based on one number.</div>
+</section>
+
+<section id="calculator">
+<h2>🧮 Interactive nutrition tools</h2>
+<div class="two">
+ <div class="card">
+  <h3>Food serving estimator</h3>
+  <p class="small">Choose a listed food and the number of typical servings.</p>
+  <label for="calcFood">Food</label><select id="calcFood"></select>
+  <label for="servings">Number of servings</label><input id="servings" type="number" min="0.5" max="10" step="0.5" value="1">
+  <button onclick="calcFood()">Estimate nutrition</button>
+  <div class="result" id="foodResult" aria-live="polite">Your estimate will appear here.</div>
+ </div>
+ <div class="card">
+  <h3>Exercise activity explorer</h3>
+  <p class="small">See a broad educational range for an activity. This is not a target or a score.</p>
+  <label for="activity">Activity</label><select id="activity">
+   <option value="walk">Easy to brisk walking</option><option value="cycle">Recreational cycling</option><option value="yoga">Gentle yoga</option><option value="dance">Dancing</option><option value="swim">Swimming</option><option value="jog">Jogging</option>
+  </select>
+  <label for="minutes">Duration (minutes)</label><input id="minutes" type="number" min="5" max="180" value="20">
+  <button onclick="calcActivity()">Show broad estimate</button>
+  <div class="result" id="activityResult" aria-live="polite">Choose an activity and duration.</div>
+ </div>
+</div>
+<p class="small">Exercise energy estimates vary widely with pace, body size, fitness, environment and individual differences. The range shown is general educational context, not a personal measurement. Movement is valuable even when calories are not counted.</p>
+</section>
+
+<section id="movement">
+<h2>🚶 Movement & fitness learning centre</h2>
+<div class="grid">
+ <div class="card"><div class="emoji">🚶‍♀️</div><h3>Walking</h3><p>A convenient everyday activity. Choose a comfortable pace and safe route.</p></div>
+ <div class="card"><div class="emoji">🚴</div><h3>Cycling</h3><p>Use a suitable helmet, follow road rules and choose a safe area.</p></div>
+ <div class="card"><div class="emoji">💃</div><h3>Dance</h3><p>Music and movement can make activity enjoyable.</p></div>
+ <div class="card"><div class="emoji">🏸</div><h3>Sports & play</h3><p>Games can build coordination, teamwork and movement skills.</p></div>
+ <div class="card"><div class="emoji">🤸</div><h3>Stretching</h3><p>Move gently, avoid bouncing and stop if something hurts.</p></div>
+ <div class="card"><div class="emoji">🪑</div><h3>Break up sitting</h3><p>Take comfortable movement breaks during long periods of sitting.</p></div>
+</div>
+</section>
+
+<section id="yoga">
+<h2>🧘 Yoga, breathing & wellbeing</h2>
+<div class="grid">
+ <div class="card"><h3>Mountain pose</h3><p>Stand comfortably, feet grounded, shoulders relaxed and breathe naturally.</p></div>
+ <div class="card"><h3>Cat–cow movement</h3><p>On hands and knees, gently alternate between rounding and lengthening the back.</p></div>
+ <div class="card"><h3>Child's pose</h3><p>Rest in a comfortable kneeling position only if it feels suitable for your body.</p></div>
+ <div class="card"><h3>Quiet breathing</h3><p>Breathe gently and naturally. Never force or hold your breath.</p></div>
+</div>
+<div class="callout">Yoga should feel comfortable. Avoid difficult poses without qualified guidance. If you feel pain, dizziness or discomfort, stop and seek help from a trusted adult or qualified professional.</div>
+</section>
+
+<section id="recipes">
+<h2>🍲 Simple recipe ideas</h2>
+<div class="grid">
+ <div class="card recipe"><h3>🥣 Vegetable ragi porridge</h3><p>Ingredients: ragi flour, water or milk, vegetables if making a savoury version, and mild seasonings.</p><p><b>Method:</b> Mix flour with cool water, cook while stirring until smooth, then add chosen ingredients.</p></div>
+ <div class="card recipe"><h3>🥗 Sprout & vegetable salad</h3><p>Ingredients: cooked sprouts, cucumber, tomato, carrot, lemon and herbs.</p><p><b>Method:</b> Mix ingredients. Use properly washed produce and safely prepared sprouts.</p></div>
+ <div class="card recipe"><h3>🍚 Dal, rice & vegetables</h3><p>Ingredients: rice, dal, seasonal vegetables and spices.</p><p><b>Method:</b> Cook thoroughly and serve together for a varied meal.</p></div>
+ <div class="card recipe"><h3>🥛 Curd & fruit bowl</h3><p>Ingredients: plain curd and seasonal fruit pieces.</p><p><b>Method:</b> Combine just before serving. Choose fruit that is fresh and washed.</p></div>
+</div>
+</section>
+
+<section id="learn">
+<h2>📚 Learn nutrition basics</h2>
+<div class="grid">
+ <div class="card"><h3>Protein</h3><p>Helps the body grow and repair. Sources include pulses, beans, milk, curd, eggs, nuts and seeds.</p></div>
+ <div class="card"><h3>Carbohydrates</h3><p>An important energy source. Sources include rice, millets, fruits, vegetables and grains.</p></div>
+ <div class="card"><h3>Healthy fats</h3><p>Support normal body functions. Sources include nuts, seeds and some plant oils.</p></div>
+ <div class="card"><h3>Fibre</h3><p>Supports digestion. Found in vegetables, fruits, pulses, whole grains and millets.</p></div>
+ <div class="card"><h3>Vitamins & minerals</h3><p>Needed for many body functions. Eating a variety of foods helps provide them.</p></div>
+ <div class="card"><h3>Hydration</h3><p>Drink fluids regularly and pay attention to thirst, weather and activity.</p></div>
+</div>
+<h2>🎯 Quick nutrition quiz</h2>
+<div class="card" id="quiz">
+ <div class="quiz-q"><b>1. Which food group is a common source of dietary fibre?</b><label><input type="radio" name="q1" value="a"> Sugary drinks</label><label><input type="radio" name="q1" value="b"> Fruits, vegetables and whole grains</label><label><input type="radio" name="q1" value="c"> Only oils</label></div>
+ <div class="quiz-q"><b>2. Why do we need protein?</b><label><input type="radio" name="q2" value="a"> For growth and repair</label><label><input type="radio" name="q2" value="b"> To replace water</label><label><input type="radio" name="q2" value="c"> We do not need it</label></div>
+ <div class="quiz-q"><b>3. What is a useful way to understand packaged food?</b><label><input type="radio" name="q3" value="a"> Look only at the front picture</label><label><input type="radio" name="q3" value="b"> Read serving size, ingredients and nutrition label</label><label><input type="radio" name="q3" value="c"> Ignore the label</label></div>
+ <div class="quiz-q"><b>4. What should you do if an exercise causes pain or dizziness?</b><label><input type="radio" name="q4" value="a"> Push harder</label><label><input type="radio" name="q4" value="b"> Stop and seek appropriate help</label><label><input type="radio" name="q4" value="c"> Ignore it</label></div>
+ <button onclick="gradeQuiz()">Check my answers</button><div class="result" id="quizResult" aria-live="polite">Your quiz result will appear here.</div>
+</div>
+</section>
+
+<section id="habits">
+<h2>🌱 Healthy habit checklist</h2>
+<div class="card">
+ <p>Use this as a gentle reminder—not a test or a target.</p>
+ <label><input type="checkbox"> I included a variety of foods today.</label>
+ <label><input type="checkbox"> I had fruits or vegetables.</label>
+ <label><input type="checkbox"> I drank fluids regularly.</label>
+ <label><input type="checkbox"> I took comfortable movement breaks.</label>
+ <label><input type="checkbox"> I made time to rest and sleep.</label>
+ <label><input type="checkbox"> I practised a calming activity.</label>
+ <button class="secondary" onclick="document.querySelectorAll('#habits input').forEach(x=>x.checked=false)">Reset checklist</button>
+</div>
+</section>
+
+<section id="label">
+<h2>🏷️ How to read a food label</h2>
+<div class="card">
+ <ol>
+  <li><b>Serving size:</b> Check how much food the listed values refer to.</li>
+  <li><b>Energy:</b> Usually shown in kcal or kJ.</li>
+  <li><b>Protein, carbohydrate and fat:</b> Compare the amounts per serving.</li>
+  <li><b>Fibre and sodium:</b> Notice these as part of the overall picture.</li>
+  <li><b>Ingredients:</b> Ingredients are generally listed by weight, from more to less.</li>
+  <li><b>Allergens:</b> Check warnings if you have a known food allergy.</li>
+ </ol>
+</div>
+</section>
+
+<section id="about">
+<h2>ℹ️ About this awareness project</h2>
+<div class="card">
+ <p><b>Goal:</b> Improve understanding of balanced nutrition, food safety, physical activity and wellbeing through accessible learning tools.</p>
+ <p><b>Intended audience:</b> Students, families and community members.</p>
+ <p><b>Project activities:</b> Awareness sessions, food-label demonstrations, recipe education, quizzes and healthy-habit discussions.</p>
+ <p><b>Evaluation ideas:</b> Compare anonymous knowledge quiz results before and after an awareness session. Do not collect unnecessary personal or medical information.</p>
+</div>
+</section>
+
+<div class="callout"><b>Health notice:</b> This website provides general educational information only. It does not diagnose, treat or prescribe diets, calorie targets, weight changes or exercise programmes. Food and activity needs differ between people, especially during growth. For personal health concerns, allergies, medical conditions or nutrition advice, speak with a qualified healthcare professional and a trusted adult.</div>
+</main>
+<footer class="footer">
+ <b>Health & Nutrition Awareness</b><br>
+ Learn with curiosity. Choose variety. Move in ways that feel good.<br>
+ <span class="small" style="color:#c5ded0">Educational student project • Information should be checked against reliable health sources.</span>
+</footer>
+<script>
+const foods=[
+{name:"Idli",serving:"2 medium",kcal:120,protein:4,carbs:24,fat:1,fibre:2},
+{name:"Plain dosa",serving:"1 medium",kcal:150,protein:3,carbs:22,fat:5,fibre:1},
+{name:"Cooked rice",serving:"1 cup",kcal:200,protein:4,carbs:45,fat:0.5,fibre:1},
+{name:"Ragi mudde",serving:"1 medium",kcal:150,protein:3,carbs:32,fat:1,fibre:3},
+{name:"Chapati",serving:"1 medium",kcal:110,protein:3,carbs:18,fat:3,fibre:3},
+{name:"Cooked dal",serving:"1/2 cup",kcal:115,protein:7,carbs:18,fat:2,fibre:5},
+{name:"Banana",serving:"1 medium",kcal:105,protein:1,carbs:27,fat:0.4,fibre:3},
+{name:"Apple",serving:"1 medium",kcal:95,protein:0.5,carbs:25,fat:0.3,fibre:4},
+{name:"Plain curd",serving:"1/2 cup",kcal:75,protein:4,carbs:6,fat:4,fibre:0},
+{name:"Boiled egg",serving:"1 large",kcal:78,protein:6,carbs:0.6,fat:5,fibre:0},
+{name:"Roasted peanuts",serving:"30 g",kcal:170,protein:7,carbs:5,fat:14,fibre:2},
+{name:"Cooked chickpeas",serving:"1/2 cup",kcal:135,protein:7,carbs:22,fat:2,fibre:6},
+{name:"Milk",serving:"1 cup",kcal:120,protein:8,carbs:12,fat:5,fibre:0},
+{name:"Carrot",serving:"1 medium",kcal:25,protein:0.5,carbs:6,fat:0.1,fibre:2}
+];
+function renderFoods(){
+ const q=document.getElementById('foodSearch').value.toLowerCase();
+ document.getElementById('foodList').innerHTML=foods.filter(f=>f.name.toLowerCase().includes(q)).map(f=>`<div class="food"><strong>${f.name}</strong><span>Typical serving: ${f.serving}</span><br><b>~${f.kcal} kcal</b><div class="small">Protein ${f.protein}g • Carbs ${f.carbs}g • Fat ${f.fat}g • Fibre ${f.fibre}g</div></div>`).join('')||'<p>No matching food found. Try another name.</p>';
+}
+function fillFoods(){document.getElementById('calcFood').innerHTML=foods.map((f,i)=>`<option value="${i}">${f.name} (${f.serving})</option>`).join('')}
+function calcFood(){
+ const f=foods[Number(document.getElementById('calcFood').value)],n=Number(document.getElementById('servings').value);
+ if(!Number.isFinite(n)||n<=0||n>10){document.getElementById('foodResult').textContent='Please enter a serving amount from 0.5 to 10.';return}
+ document.getElementById('foodResult').innerHTML=`Approximate total for ${n} serving(s) of ${f.name}: <b>${Math.round(f.kcal*n)} kcal</b><br>Protein ${+(f.protein*n).toFixed(1)}g • Carbs ${+(f.carbs*n).toFixed(1)}g • Fat ${+(f.fat*n).toFixed(1)}g • Fibre ${+(f.fibre*n).toFixed(1)}g`;
+}
+const activity={walk:[80,140],cycle:[120,220],yoga:[50,90],dance:[120,200],swim:[150,250],jog:[180,300]};
+function calcActivity(){
+ const m=Number(document.getElementById('minutes').value),a=document.getElementById('activity').value;
+ if(!Number.isFinite(m)||m<5||m>180){document.getElementById('activityResult').textContent='Choose a duration between 5 and 180 minutes.';return}
+ const [lo,hi]=activity[a],low=Math.round(lo*m/10),high=Math.round(hi*m/10);
+ document.getElementById('activityResult').textContent=`Broad educational estimate: about ${low}–${high} activity units (kcal range may differ substantially between people). This is not a personal measurement or a goal.`;
+}
+function gradeQuiz(){
+ const answers={q1:'b',q2:'a',q3:'b',q4:'b'};let score=0;
+ for(const [q,a] of Object.entries(answers)){const chosen=document.querySelector(`input[name="${q}"]:checked`);if(chosen&&chosen.value===a)score++}
+ document.getElementById('quizResult').textContent=`You answered ${score} out of 4 correctly. ${score===4?'Excellent learning!':'Review the learning cards and try again.'}`;
+}
+renderFoods();fillFoods();
+</script>
+</body></html>
